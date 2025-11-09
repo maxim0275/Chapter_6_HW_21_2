@@ -1,5 +1,5 @@
 from http.server import BaseHTTPRequestHandler, HTTPServer
-from pythonProject.src.class_RequestHandler import RequestHandler
+from src.class_RequestHandler import RequestHandler
 
 
 def run(server_class=HTTPServer, handler_class=RequestHandler):

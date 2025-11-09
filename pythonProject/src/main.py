@@ -1,3 +1,3 @@
-from pythonProject.src.http_server import run
+from src.http_server import run
 
 run()
